@@ -87,7 +87,12 @@ The good news is, you don’t have to take my word for it! Here’s a high-power
 > 
 > -Jensen Huang to Bloomberg’s Emily Chang, [The rise and reckoning of Jensen Huang (2026)](https://www.youtube.com/watch?v=JW5s9Md4U2U) 
 
-Having neither a succession plan nor a corporate structure that can survive without you, is an interesting way to live up to that sentiment. Clearly the very best person to hang the future on.
+Having neither a succession plan nor a corporate structure that can survive without you, is an interesting way to live up to that sentiment. 
+
+> [!warning]
+> Jensen’s approach to running Nvidia isn’t so much leadership as it is a deadman switch.
+
+Clearly the very best person to hang the future on.
 
 ---
 
