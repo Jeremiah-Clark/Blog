@@ -5,6 +5,8 @@
 // pinned versions with Subresource Integrity hashes (see LIBS below). The
 // blog-specific extras are small markdown-it plugins further down:
 //   - callouts:   > [!NOTE] Optional title   (GitHub and Obsidian style)
+//   - pull quotes: > [!PULLQUOTE] becomes <blockquote class="blog-pullquote">;
+//                 other viewers show it as an ordinary blockquote
 //   - figures:    a paragraph that is only an image becomes <figure> with the
 //                 alt text as its caption
 //   - wikilinks:  Obsidian [[Post name|label]], [[#Heading]], ![[image.png|300]]
@@ -264,6 +266,17 @@
       if (j >= tokens.length) continue;
 
       var type = m[1].toLowerCase();
+      if (type === 'pullquote' || type === 'pull-quote') {
+        // Pull quote: keep it a blockquote, just tagged with a class. Text on
+        // the marker line is part of the quote, not a title.
+        tokens[i].attrJoin('class', 'blog-pullquote');
+        var after = inl.content.slice(m[0].length);
+        var first = m[3].trim();
+        var text = first ? first + (after ? '\n' + after : '') : after;
+        if (text.trim()) inl.content = text;
+        else tokens.splice(i + 1, 3);
+        continue;
+      }
       tokens[i].type = 'callout_open';
       tokens[i].meta = {
         type: type,
