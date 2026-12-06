@@ -26,9 +26,9 @@ I’ve always found defending billionaires to be an odd impulse—they’re **bi
 
 That said, one particular strain of that defense is particularly irksome to me. “Why do we hold executives to a higher standard?” plead wannabe thought leaders on LinkedIn. “They’re only human.” Some even lean on Bible quotes to defend his adultery, which is rich. I’ve literally seen “He that is without sin among you, let him first cast a stone” (John 8:7, KJV) invoked on social media. 
 
-Well, I’ve never screwed around on my wife, I’ve never illegally sold anything to a foreign adversary, and I have this *just perfect* casting stone to hand, so… let’s do this.
+Well, I’ve never screwed around on my wife, I’ve never illegally sold anything to a foreign adversary, and I have this *just perfect* stone to hand, so… let’s do this.
 
-![Just look at it. It’s perfect. Just *begging* to be cast.](../images/20261116-textured_stone_oval_brown.jpeg)
+![Look at it. It’s perfect. Just *begging* to be cast.](../images/20261116-textured_stone_oval_brown.jpeg)
 
 You’re **damn right** we hold the officers of multi trillion-dollar corporations to a higher standard. Anything less is suicidally stupid. No one with that level of power and influence is allowed to be “only human” anymore. 
 
@@ -46,17 +46,15 @@ How disappointing, then, to discover he’s just another tech bro when you get d
 
 > As an aside, I hope Huang’s presumably soon-to-be ex-wife, Lori, actually does take half of everything he has. She could join MacKenzie Scott in embarrassing her ex by using all that wealth—wealth that she was key in enabling—to do some actual good.
 
-Broadening the view, this is the same argument I’ve been having for years. Someone in a position of power does something careless or capricious and people rush to their defense. It’s always the same weak apologetics.
+Broadening the view, this is the same argument I’ve been having for years. Someone in a position of power does something careless or capricious and people rush to their defense. It’s always the same weak apologetics. 
 
-“Everyone makes mistakes!” 
-
-“Why hold them to a higher standard?” 
-
-“They’re only human!” 
+“Why hold them to a higher standard?”  
+“Everyone makes mistakes!”  
+“They’re *only human!”* 
 
 Spare me. 
 
-Once a person attains a position of sufficient power or influence, they give up the luxury of being “only human.” That might sound unfair, but that’s the price of power. Or, it would be in a well-ordered society.
+Once a person attains a position of sufficient power or influence, they no longer have the luxury of being “only human.” That might sound unfair, but that’s the price of power. Or, it would be in a well-ordered society.
 
 Wealth isn’t the only kind of power I have no patience for coddling. The same rule holds true for doctors, surgeons, judges, politicians, prosecutors, the police, prison guards, bankers, soldiers, and even children’s caretakers and teachers. Often when things go wrong there are mitigating circumstances. Accidents and honest mistakes happen. That’s true and should always be considered. 
 
@@ -71,9 +69,9 @@ In all of these cases we need to know *without question* that we can trust the p
 
 ![Uncle Ben knows what’s up.](../images/20261117-man_quote_responsibility_power.png)
 
-The police wonder why people don’t trust them after they close ranks to protect officers who killed a sleeping woman after kicking in the door of the wrong apartment, or the shooting of a man laying on the ground with his hands up. The Supreme Court wonders why no one treats its shadow-docket rulings as impartial when, first, there’s a “shadow docket” at all, and second, so many of its actions are clearly aimed at furthering highly partisan political goals.
+The police wonder why people don’t trust them after they close ranks to protect the officers who killed a sleeping woman after kicking in the door of the wrong apartment, or the shooting of a man laying on the ground with his hands up. The Supreme Court wonders why no one treats its shadow-docket rulings as impartial when, first, there’s a “shadow docket” at all, and second, so many of its actions are clearly aimed at furthering highly partisan political goals.
 
-And now, once again, a wealthy and powerful executive gets away with behavior that would at the very least ruin our careers, and likely land us in jail. 
+And now, once again, a wealthy and powerful executive gets away with behavior that would at the very least ruin our careers, and likely land us in prison. 
 
 Because *money.* And still they question the outrage.
 
@@ -82,15 +80,17 @@ It’s especially rich that the people rushing to a CEO’s defense are usually 
 > [!pullquote]
 > If you want power and the rewards that come with it, you have to accept the responsibility as well.
 
-But, I’m not a high-powered CEO, you say. I can’t possibly know what pressures they’re under or what the job *really* takes. That’s a fair point. 
+But, I’m not a high-powered CEO, you say. I can’t possibly know what pressures they’re under or what the job *really* takes. That’s a fair point. The good news is, you don’t have to take my word for it! Here’s a high-powered CEO talking about exactly this issue:
 
-The good news is, you don’t have to take my word for it! Here’s a high-powered CEO talking about exactly this issue:
-
-> “You know, I think you have to hold yourself responsible. You have agency. You're the CEO of the company, for God's sakes. You have to have high standards and expectations. […]  I'm responsible for an entire industry. And so I think the pressure of being the CEO is high, *and it's supposed to be high.* It should not be an easy job. It shouldn't be a job that you take for granted.”
-> 
+> “You know, I think you have to hold yourself responsible. You have agency. You're the CEO of the company, for God's sakes. You have to have high standards and expectations. 
+>
+> […]  
+>
+> I'm responsible for an entire industry. And so I think the pressure of being the CEO is high, *and it's supposed to be high.* It should not be an easy job. It shouldn't be a job that you take for granted.”
+>
 > -Jensen Huang to Bloomberg’s Emily Chang, [The rise and reckoning of Jensen Huang (2026)](https://www.youtube.com/watch?v=JW5s9Md4U2U) 
 
-Having neither a succession plan nor a corporate structure that can survive without you, is an interesting way to live up to that sentiment. 
+Having neither a succession plan, nor a corporate structure that can survive without you, is an interesting way to live up to that sentiment. 
 
 > [!pullquote]
 > Jensen’s approach to running Nvidia isn’t so much leadership as it is a deadman switch.
@@ -101,11 +101,11 @@ Clearly the very best person to hang the future on.
 
 ### Sources
 
-- Amure, T.O. (2026). *Nvidia is now worth more than every economy except two*. [online] TheStreet. Available at: https://www.thestreet.com/markets/nvidia-is-now-worth-more-than-every-economy-except-two.
-- Crisolago, M. (2026). *Nvidia is about 6% of the S&P 500. if Jensen Huang is ousted, there’s no clear successor — Could chaos hit portfolios?* [online] Yahoo Finance. Available at: https://finance.yahoo.com/markets/stocks/articles/nvidia-6-p-500-jensen-230000817.html.
-- Faulders, K. (2026). *Woman at center of Nvidia scandal was in touch with China’s top spy agency: Sources*. [online] ABC News. Available at: https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034.
-- Fernandez, J. (2025). *The leading generative AI companies*. [online] IoT Analytics. Available at: https://iot-analytics.com/leading-generative-ai-companies/.
-- Jensen Huang. (2026). In: *Wikipedia*. [online] Available at: https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldid=1378948026.
-- *The rise and reckoning of Jensen Huang | the circuit with Emily Chang*. (2026). [Video] Directed by Bloomberg Originals. YouTube. Available at: https://www.youtube.com/watch?v=JW5s9Md4U2U.
-- Sterling (2026). *AI chips industry data*. [online] Sterlingcharts.com. Available at: https://sterlingcharts.com/sectors/ai-chips.
-- TOI Lifestyle Desk (2026). *Jensen Huang and his iconic leather jacket: What psychology says about older men and dressing like a youngster*. [online] The Times of India. Available at: https://timesofindia.indiatimes.com/life-style/fashion/buzz/jensen-huang-and-his-iconic-leather-jacket-what-psychology-says-about-older-men-and-them-dressing-like-a-youngster/articleshow/136120405.cms.
+- Amure, T.O. (2026). *Nvidia is now worth more than every economy except two*. [online] TheStreet. Available at: [https://www.thestreet.com/markets/nvidia-is-now-worth-more-than-every-economy-except-two](https://www.thestreet.com/markets/nvidia-is-now-worth-more-than-every-economy-except-two).
+- Crisolago, M. (2026). *Nvidia is about 6% of the S&P 500. if Jensen Huang is ousted, there’s no clear successor — Could chaos hit portfolios?* [online] Yahoo Finance. Available at: [https://finance.yahoo.com/markets/stocks/articles/nvidia-6-p-500-jensen-230000817.html](https://finance.yahoo.com/markets/stocks/articles/nvidia-6-p-500-jensen-230000817.html).
+- Faulders, K. (2026). *Woman at center of Nvidia scandal was in touch with China’s top spy agency: Sources*. [online] ABC News. Available at: [https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034](https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034).
+- Fernandez, J. (2025). *The leading generative AI companies*. [online] IoT Analytics. Available at: [https://iot-analytics.com/leading-generative-ai-companies/](https://iot-analytics.com/leading-generative-ai-companies/).
+- Jensen Huang. (2026). In: *Wikipedia*. [online] Available at: [https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldid=1378948026](https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldid=1378948026).
+- *The rise and reckoning of Jensen Huang | the circuit with Emily Chang*. (2026). [Video] Directed by Bloomberg Originals. YouTube. Available at: [https://www.youtube.com/watch?v=JW5s9Md4U2U](https://www.youtube.com/watch?v=JW5s9Md4U2U).
+- Sterling (2026). *AI chips industry data*. [online] Sterlingcharts.com. Available at: [https://sterlingcharts.com/sectors/ai-chips](https://sterlingcharts.com/sectors/ai-chips).
+- TOI Lifestyle Desk (2026). *Jensen Huang and his iconic leather jacket: What psychology says about older men and dressing like a youngster*. [online] The Times of India. Available at: [https://timesofindia.indiatimes.com/life-style/fashion/buzz/jensen-huang-and-his-iconic-leather-jacket-what-psychology-says-about-older-men-and-them-dressing-like-a-youngster/articleshow/136120405.cms](https://timesofindia.indiatimes.com/life-style/fashion/buzz/jensen-huang-and-his-iconic-leather-jacket-what-psychology-says-about-older-men-and-them-dressing-like-a-youngster/articleshow/136120405.cms).
