@@ -3,7 +3,7 @@ title: “Only Human”
 author: Jeremiah D Clark
 date: 2026-11-25
 slug: casting_stones
-tags: business, ethics
+tags: business, ethics, AI
 ---
 
 ## Why I’ll happily cast the first stone
