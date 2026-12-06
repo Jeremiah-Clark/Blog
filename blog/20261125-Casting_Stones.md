@@ -1,5 +1,5 @@
 ---
-title: \“Only Human\”
+title: “Only Human”
 author: Jeremiah D Clark
 date: 2026-11-25
 slug: casting_stones
