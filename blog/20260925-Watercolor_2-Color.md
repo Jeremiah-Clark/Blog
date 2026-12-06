@@ -88,7 +88,8 @@ Adding more colors for the light to pass through or reflect off **subtracts** mo
 One result of this difference worth highlighting is that **with subtractive color mixing, the resulting color is necessarily** ***less bright*** **than the colors mixed to make it.** 
 This makes sense once you realize that by adding colors, you are subtracting the amount of light that is reflected.
 
-*The key takeaway is that **when talking about paint, we’re talking exclusively about subtractive color mixing.***
+> [!pullquote]
+> *The key takeaway is that **when talking about paint, we’re talking exclusively about subtractive color mixing.***
 
 > [!note]
 > Digging deeper, projected and reflected light have a very interesting relationship. Thinking too much about it can trap you in a chicken-and-egg loop. 
@@ -162,7 +163,10 @@ CMY also covers the visible spectrum somewhat more evenly than RYB, which bunche
 
 ### Digital vs. Pigment Colors
 
-One last wrinkle to explore: **Actual pigment colors behave differently from theoretically perfect digital colors.** 
+One last wrinkle to explore: 
+
+> [!pullquote]
+> **Actual pigment colors behave differently from theoretically perfect digital colors.** 
 
 I confess that this part tripped me up. 
 
@@ -213,7 +217,8 @@ Not perfect, but much better.
 > [!important]
 > I need to stress that no matter how carefully measurements were taken, the positions of pigments on the Artist's Color Wheel are not exact. There is necessarily some judgment, bias, interpretation, and unavoidable inexactitude involved. By the same token, the placement and size of the wedges I overlaid reflect my best attempt, but are still down to personal judgment and bias. 
 
-***This is a useful framework, not an absolute truth.*** 
+> [!pullquote]
+> ***This is a useful framework, not an absolute truth.*** 
 
 You can drive yourself crazy trying to nail this stuff down, which is a big part of what makes watercolor—and physical mediums in general—both frustrating and beguiling.
 
@@ -224,7 +229,8 @@ For simplicity, I’ve turned it into a traditional color wheel with the colors 
 
 ![The Pigment Color Wheel.  Image by author.](../images/Pigment_Wheel.png)
 
-***This color wheel will be our guide for the next steps.*** 
+>  [!pullquote]
+> ***This color wheel will be our guide for the next steps.*** 
 
 There is *far* more to color theory, of course, but this is what we need for our purposes.
 

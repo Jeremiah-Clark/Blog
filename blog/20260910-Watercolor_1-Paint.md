@@ -25,6 +25,8 @@ I’ve been neck-deep in this research for a while now, so I’m writing this **
 
 To be clear, I’m not going to tell you exactly what paper, brushes, and paints you should acquire (though I will have a few recommendations after each part, if you want a place to start). I’m giving you a solid base of factual knowledge so you can approach watercolor with greater confidence. 
 
+> [!pullquote]
+>
 > **My goal is to give you the tools you need to choose for yourself—without getting overwhelmed like I did.**
 
 ---
@@ -211,6 +213,8 @@ The key is that when you mix two single-pigment paints, you only have to account
 If you mix two paints that have two pigments each, now you have to account for the interactions of *four* pigments with each other. 
 The more pigments you mix, the more likely you are to create a muddy color.
 
+> [!pullquote]
+>
 > The takeaway of all of this is: Pigments are complicated. Checking the pigment is the first step in exploring new colors, not the last. Knowing what to look for now will make that much easier.
 
 ## 2. Binder
