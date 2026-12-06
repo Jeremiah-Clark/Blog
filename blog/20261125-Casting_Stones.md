@@ -78,7 +78,7 @@ Because *money.* And still they question the outrage.
 
 It’s especially rich that the people rushing to a CEO’s defense are usually the same who will argue that CEOs deserve their extortionistic salaries, stratospheric bonuses, and golden parachutes (even if the company they lead is currently burning to the ground) specifically *because* their actions and decisions are so very consequential. 
 
-> [!important]
+> [!pullquote]
 > If you want power and the rewards that come with it, you have to accept the responsibility as well.
 
 But, I’m not a high-powered CEO, you say. I can’t possibly know what pressures they’re under or what the job *really* takes. That’s a fair point. 
@@ -91,7 +91,7 @@ The good news is, you don’t have to take my word for it! Here’s a high-power
 
 Having neither a succession plan nor a corporate structure that can survive without you, is an interesting way to live up to that sentiment. 
 
-> [!warning]
+> [!pullquote]
 > Jensen’s approach to running Nvidia isn’t so much leadership as it is a deadman switch.
 
 Clearly the very best person to hang the future on.
