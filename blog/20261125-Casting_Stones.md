@@ -1,12 +1,10 @@
 ---
-title: “Only Human”
+title: “Only Human” or Why I’ll happily cast the first stone
 author: Jeremiah D Clark
 date: 2026-11-25
 slug: casting_stones
 tags: business, ethics, AI
 ---
-
-### Why I’ll happily cast the first stone
 
 Following the revelations around Jensen Huang and his subsequent resignation—and just 11 days later, because we can’t have nice things, his reinstatement—SO MANY pixels have been spent defending him and his actions. 
 
