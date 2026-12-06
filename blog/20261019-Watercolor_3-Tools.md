@@ -15,7 +15,8 @@ tags: art
 >
 > Also, **links in this article may be affiliate links**. If you use them to buy something, your price won’t be affected, but I’ll earn a small commission.
 
-Now that we have our paints, we need the tools of the trade to make use of them.
+> [!pullquote]
+> Now that we have our paints, we need the tools of the trade to make use of them.
 
 ---
 
@@ -151,6 +152,7 @@ The spiral bound options in particular nearly always have wood pulp or blended p
 
 **Blocks**
 
+> [!pullquote]
 > Blocks are by far the best way to do watercolor on the go.
 
 Blocks are unique to watercolor, as far as I can tell.
