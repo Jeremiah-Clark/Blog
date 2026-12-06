@@ -21,7 +21,8 @@ Following the revelations around Jensen Huang and his subsequent resignation—a
 
 I’ve always found defending billionaires to be an odd impulse—they’re **billionaires.** They certainly don’t need your help, and they absolutely couldn’t give less of a shit about you or anyone else. 
 
-**No matter how much you love the billionaires, they’ll never love you back.**
+> [!pullquote]
+> **No matter how much you love the billionaires, they’ll never love you back.**
 
 That said, one particular strain of that defense is particularly irksome to me. “Why do we hold executives to a higher standard?” plead wannabe thought leaders on LinkedIn. “They’re only human.” Some even lean on Bible quotes to defend his adultery, which is rich. I’ve literally seen “He that is without sin among you, let him first cast a stone” (John 8:7, KJV) invoked on social media. 
 
@@ -98,7 +99,7 @@ Clearly the very best person to hang the future on.
 
 ---
 
-## Sources
+### Sources
 
 - Amure, T.O. (2026). *Nvidia is now worth more than every economy except two*. [online] TheStreet. Available at: https://www.thestreet.com/markets/nvidia-is-now-worth-more-than-every-economy-except-two.
 - Crisolago, M. (2026). *Nvidia is about 6% of the S&P 500. if Jensen Huang is ousted, there’s no clear successor — Could chaos hit portfolios?* [online] Yahoo Finance. Available at: https://finance.yahoo.com/markets/stocks/articles/nvidia-6-p-500-jensen-230000817.html.
